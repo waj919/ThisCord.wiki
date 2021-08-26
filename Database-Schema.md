@@ -56,7 +56,7 @@
 `sender_id` references `users`
 `chat_id` references chat
 
-#Direct Messaging
+# Direct Messaging
 
 | Column Name  | Data Type  | Details                        |
 |--------------|------------|--------------------------------|
