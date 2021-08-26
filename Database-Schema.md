@@ -21,7 +21,6 @@
 | `id`           | integer    | not null, primary key          |
 | `creator_id`     | integer    | not null, foreign key, indexed |
 | `name`         | string     | not null                       |
-| `public`       | boolean    | not null                       |
 | `server_type`  | string     |                                |
 | `created_at`   | datetime   | not null                       |
 | `updated_at`   | datetime   | not null                       |
@@ -36,7 +35,6 @@
 | `id`           | integer    | not null, primary key          |
 | `server_id`    | integer    | not null, foreign key, indexed |
 | `name`         | string     | not null                       |
-| `public`         | boolean     | not null                       |
 | `created_at`   | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
