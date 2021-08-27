@@ -32,13 +32,13 @@
 * `UPDATE /api/channels/:id` edits channel settings 
 * `DELETE /api/channels/:id` deletes the channel
 
-# Messages 
+# `Messages`
 
 * `POST /api/messages` creates a new message 
 * `UPDATE /api/messages/:id` edits the message
 * `DELETE /api/messages/:id` deletes the message
 
-# Direct Messages
+# `Direct Messages`
 
 * `POST /api/dms` creates a new direct message
 * `GET /api/dms/:id` returns the messages in that specific direct message
