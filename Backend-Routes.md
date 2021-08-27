@@ -38,10 +38,3 @@
 * `UPDATE /api/messages/:id` edits the message
 * `DELETE /api/messages/:id` deletes the message
 
-# `Direct Messages`
-
-* `POST /api/dms` creates a new direct message
-* `GET /api/dms/:id` returns the messages in that specific direct message
-* `DELETE /api/dms/:id` deletes the direct message 
-
-
