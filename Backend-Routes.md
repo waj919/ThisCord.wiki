@@ -25,4 +25,23 @@
 * `UPDATE /api/servers/:id` edits server settings 
 * `DELETE /api/servers/:id` deletes the server
 
+# `Channel`
+
+* `GET /api/channels/:id` gets the channel information and its messages
+* `POST /api/channels` creates a new channel
+* `UPDATE /api/channels/:id` edits channel settings 
+* `DELETE /api/channels/:id` deletes the channel
+
+# Messages 
+
+* `POST /api/messages` creates a new message 
+* `UPDATE /api/messages/:id` edits the message
+* `DELETE /api/messages/:id` deletes the message
+
+# Direct Messages
+
+* `POST /api/dms` creates a new direct message
+* `GET /api/dms/:id` returns the messages in that specific direct message
+* `DELETE /api/dms/:id` deletes the direct message 
+
 
