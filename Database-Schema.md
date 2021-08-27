@@ -68,6 +68,8 @@
 * `user_id` and `friend_id` references `users` 
 * `user_id` and `friend_id` have indexes
 
+#Friends
+
 | Column Name  | Data Type  | Details                        |
 |--------------|------------|--------------------------------|
 | `id`           | integer    | not null, primary key          |
