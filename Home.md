@@ -6,3 +6,5 @@ Welcome to the ThisCord wiki!
 [MVP List](https://github.com/waj919/ThisCord/wiki/MVP-List)
 
 [Database Schema](https://github.com/waj919/ThisCord/wiki/Database-Schema)
+
+[Backend Routes](https://github.com/waj919/ThisCord/wiki/Backend-Routes)
