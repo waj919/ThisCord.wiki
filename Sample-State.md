@@ -91,7 +91,7 @@
         body: “let’s go to the park to relax and have a picnic”
       }
     },
-    direct_messages: {
+    directMessages: {
       1: {
         id: 1,
         user_id: 1,
