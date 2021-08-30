@@ -8,3 +8,6 @@ Welcome to the ThisCord wiki!
 [Database Schema](https://github.com/waj919/ThisCord/wiki/Database-Schema)
 
 [Backend Routes](https://github.com/waj919/ThisCord/wiki/Backend-Routes)
+
+[Sample State](https://github.com/waj919/ThisCord/wiki/Sample-State)
+
