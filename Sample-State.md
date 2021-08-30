@@ -91,7 +91,7 @@
         body: “let’s go to the park to relax and have a picnic”
       }
     },
-    directMessages: {
+    direct_messages: {
       1: {
         id: 1,
         userId: 1,
@@ -117,17 +117,18 @@
         friendId: 1
       }
     },
-  ui: {
-      loading: false,
-      modal: "sign up",
-      modal: "sign in"
-  },
-  session: {
-      currentUserId: 1,
-  },
-  errors: {
-      signin: ["Invalid email", "Invalid password"],
-      signup: ["Email is already registered", "Invalid password", "Invalid username"]
+    ui: {
+        loading: false,
+        modal: "sign up",
+        modal: "sign in"
+    },
+    session: {
+        currentUserId: 1,
+    },
+    errors: {
+        signin: ["Invalid email", "Invalid password"],
+        signup: ["Email is already registered", "Invalid password", "Invalid username"]
+    }
   }
 }
 ```
