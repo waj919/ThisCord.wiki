@@ -27,8 +27,6 @@
 
 * `/`
   * `SplashContent`
-    * `LoginButton`
-    * `SignupButton`
 * `/login`
   * `LoginForm`
 * `/signup`
