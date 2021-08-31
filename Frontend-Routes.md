@@ -4,7 +4,7 @@
     * `NavLinks`
     * `ServersSidebar`
     * [Main Component]
-    * `Footers
+    * `Footers`
 
 
 # Logged In
@@ -30,7 +30,7 @@
     * `LoginButton`
     * `SignupButton`
 * `/login`
-  * `LoginForm
+  * `LoginForm`
 * `/signup`
   * `SignupForm`
 
