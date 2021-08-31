@@ -11,3 +11,5 @@ Welcome to the ThisCord wiki!
 
 [Sample State](https://github.com/waj919/ThisCord/wiki/Sample-State)
 
+[Frontend Routes](https://github.com/waj919/ThisCord/wiki/Frontend-Routes)
+
