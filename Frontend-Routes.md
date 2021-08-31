@@ -7,6 +7,9 @@
     * `Footers`
 
 
+The following routes will be defined in the `App` Component, and will render the componenets as the [Main Component] above.
+
+
 # Logged In
 * `/server/:server_id`
   * `ServerSettings`
