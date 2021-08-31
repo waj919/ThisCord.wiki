@@ -2,7 +2,7 @@
 * Root 
   * App
     * `NavLinks`
-
+    * `ServersSidebar`
     * [Main Component]
     * `Footers
 
@@ -19,8 +19,28 @@
     * `ChatIndexItem`
 
 * `dm/:dm_id`
-  * MessagesIndex
-     *MessagesItem
+  * `MessagesIndex`
+     * `MessagesIndexItem`
+
+
+# Not Logged In
+
+* `/`
+  * `SplashContent`
+    * `LoginButton`
+    * `SignupButton`
+* `/login`
+  * `LoginForm
+* `/signup`
+  * `SignupForm`
+
+# Modals:
+* Settings
+* Log In
+* Create Invite
+* Profile
+
+
 
 
   
