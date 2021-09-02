@@ -26,7 +26,7 @@
 | `updated_at`   | datetime   | not null                       |
 
 * `creator_id` references `users`
-* `owner_id` is indexed
+* `creator_id` is indexed
 * `server_type` used to indicated what template they want to use
 
 # Channels
