@@ -3,15 +3,15 @@
 | Column Name     | Data Type  | Details                    |
 |-----------------|------------|----------------------------|
 | `id`             | integer    | not null, primary key      |
-| `username`        | string     | not null, unique           |
+| `username`        | string     | not null,           |
 | `email`           | string     | not null, indexed, unique  |
 | `password_digest` | string     | not null                   |
 | `session_token`   | string     | not null, indexed,  unique |
 | `created_at`      | datetime   | not null                   |
 | `updated_at`     | datetime   | not null                   |
 
-* `username` is unique 
-* `username`, and `session_token` are indexed
+* `session_token` and `email` is unique 
+* `email`, and `session_token` are indexed
 * Will have a password that is not included in database to create the `password_digest`
 
 
