@@ -49,7 +49,7 @@
 | `updated_at`   | datetime   | not null                       |
 
 `sender_id` references `users`
-`chat_id` references chat
+`chat_id` references messages
 
 # Direct Messaging
 
