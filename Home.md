@@ -1,4 +1,4 @@
-Welcome to the ThisCord wiki!
+Welcome to the [ThisCord](#) wiki!
 
 
 ## ThisCord Design Documents
