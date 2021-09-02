@@ -10,8 +10,7 @@
 | `created_at`      | datetime   | not null                   |
 | `updated_at`     | datetime   | not null                   |
 
-* `session_token` and `email` is unique 
-* `email`, and `session_token` are indexed
+* `session_token` and `email` is unique and indexed
 * Will have a password that is not included in database to create the `password_digest`
 
 
