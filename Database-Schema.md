@@ -57,20 +57,6 @@
 * `channel_id` references `channels`
 * `chat_id`, `sender_id`, `channel_id` and `server_id` are indexed
 
-# `friends`
-
-| Column Name  | Data Type  | Details                        |
-|--------------|------------|--------------------------------|
-| `id`           | integer    | not null, primary key          |
-| `user_id`     | integer    | not null, foreign key, indexed |
-| `friend_id`         | integer     | not null, foreign key, indexed                       |
-| `created_at`   | datetime   | not null                       |
-| `updated_at`   | datetime   | not null                       |
-
-* `user_id` and `friend_id` references `users`
-* `[:user_id, :friend_id], unique: true` are indexed
-
-
 # `user_servers`
 
 | Column Name  | Data Type  | Details                        |
