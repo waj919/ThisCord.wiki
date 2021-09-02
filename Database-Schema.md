@@ -20,13 +20,11 @@
 | `id`           | integer    | not null, primary key          |
 | `creator_id`     | integer    | not null, foreign key, indexed |
 | `name`         | string     | not null                       |
-| `server_type`  | string     |                                |
 | `created_at`   | datetime   | not null                       |
 | `updated_at`   | datetime   | not null                       |
 
 * `creator_id` references `users`
 * `creator_id` is indexed
-* `server_type` used to indicated what template they want to use
 
 # Channels
 | Column Name  | Data Type  | Details                        |
