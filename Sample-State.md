@@ -22,8 +22,7 @@
         1: {
         id: 1,
         creatorId: 3,
-        name: “Gaming”,
-        serverType: “game”
+        name: “Gaming”
       },
       2: {
         id: 2,
@@ -33,8 +32,7 @@
       3: {
         id: 3,
         creatorId: 2,
-        name: “Leisure”,
-        server_type: “relax”
+        name: “Leisure”
       }
     },
     channels: {
