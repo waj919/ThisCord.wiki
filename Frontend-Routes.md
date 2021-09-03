@@ -18,17 +18,22 @@ The following routes will be defined in the `App` Component, and will render the
   * `Channels`
     * `ChannelsIndex`
        * `ChannelsIndexItem`
-  * `MembersIndex`
-     * `MembersIndexItem
   * `TextChannels`
     * `TextChannelItem`
-  * `ChatIndex`
-    * `ChatIndexItem`
-  * `MessageForm`
-    * `NewMessageItem`
-    * `EditMessageIndex`
+    * `ChatIndex`
+      * `ChatIndexItem`
+      * `MessageForm`
+        * `NewMessageItem`
+        * `EditMessageIndex`
 * `/servers/all`
   * `JoinServerIndex` 
+`/servers/:@me`
+  * `DMIndex`
+    * `DMIndexItem`
+    * `MessageForm`
+      * `NewMessageItem`
+      * `EditMessageIndex`
+
 
 
 
