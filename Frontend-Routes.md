@@ -27,7 +27,7 @@ The following routes will be defined in the `App` Component, and will render the
         * `EditMessageIndex`
 * `/servers/all`
   * `JoinServerIndex` 
-`/servers/:@me`
+* `/servers/:@me`
   * `DMIndex`
     * `DMIndexItem`
     * `MessageForm`
