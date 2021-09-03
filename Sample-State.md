@@ -63,20 +63,23 @@
         authorId: 3,
         chatId: 1,
         body: "aram?",
-        edited: false,
+        createdAt: 2021-09-01 00:00:00,
+        edited: false
       },
       2: {
         id: 2,
         authorId: 2,
         chatId: 1,
         body: "down!",
-        edited: false,
+        createdAt: 2021-09-01 00:00:00,
+        edited: false
       },
       3: {
         id: 3,
         authorId: 1,
         chatId: 2,
         body: "who’s down to study?",
+        createdAt: 2021-09-01 00:00:00,
         edited: false
       },
       4: {
@@ -84,6 +87,7 @@
         authorId: 2,
         chatId: 2,
         body: "what do you want to study?",
+        createdAt: 2021-09-01 00:00:00,
         edited: false
       },
       5: {
@@ -91,6 +95,7 @@
         authorId: 3,
         chatId: 3,
         body: "let’s go to the park to relax and have a picnic",
+        createdAt: 2021-09-01 00:00:00,
         edited: false
       }
     },
@@ -105,6 +110,47 @@
         userId: 2,
         friendId: 1
       }
+    },
+    usersServers: {
+
+        1: {
+            id: 1,
+            userId: 1,
+            serverId: 1
+        },
+
+        2: {
+            id: 2,
+            userId: 1,
+            serverId: 2
+        },
+
+        3: {
+            id: 3,
+            userId: 3,
+            serverId: 2
+        },
+
+        4: {
+            id: 4,
+            userId: 2,
+            serverId: 2
+        },
+        5: {
+            id: 5,
+            userId: 2,
+            serverId: 3
+        },
+        6: {
+            id: 6,
+            userId: 3,
+            serverId: 3
+        },
+        7: {
+            id: 7,
+            userId: 3,
+            serverId: 1
+        }
     }
   },
   ui: {
@@ -121,4 +167,3 @@
   }
   
 }
-```
