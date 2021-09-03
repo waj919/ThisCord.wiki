@@ -10,12 +10,10 @@
       2: {
         id: 3,
         username: "besthacker",
-        email: "besthacker@gmail.com"
       },
       3: {
         id: 3,
         username: "waj919",
-        email: "waj919@gmail.com"
       }
     },
     servers: {
