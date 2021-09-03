@@ -4,26 +4,32 @@
     * `NavLinks`
     * `ServersSidebar`
     * [Main Component]
-    * `Footers`
 
 
-The following routes will be defined in the `App` Component, and will render the componenets as the [Main Component] above.
+The following routes will be defined in the `App` Component, and will render the components as the [Main Component] above.
 
 
 # Logged In
-* `/server/:server_id`
+* `/servers/home`
+  * `ServersIndex`
+  * `NewServerForm`
+* `/channels/:serverId/:channelId`
   * `ServerSettings`
   * `Channels`
-  
-* `/channel/channel_id`
+    * `ChannelsIndex`
+       * `ChannelsIndexItem`
+  * `MembersIndex`
+     * `MembersIndexItem
   * `TextChannels`
     * `TextChannelItem`
   * `ChatIndex`
     * `ChatIndexItem`
+  * `MessageForm`
+    * `NewMessageItem`
+    * `EditMessageIndex`
+* `/servers/all`
+  * `JoinServerIndex` 
 
-* `dm/:dm_id`
-  * `MessagesIndex`
-     * `MessagesIndexItem`
 
 
 # Not Logged In
