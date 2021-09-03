@@ -4,42 +4,42 @@
     users: {
       1: {
         id: 1,
-        username: “hesterbrown”,
-        email: “hesterbrown@aim.com”
+        username: "hesterbrown",
+        email: "hesterbrown@aim.com"
       },
       2: {
         id: 3,
-        username: “besthacker”,
-        email: “besthacker@gmail.com”
+        username: "besthacker",
+        email: "besthacker@gmail.com"
       },
       3: {
         id: 3,
-        username: “waj919”,
-        email: “waj919@gmail.com”
+        username: "waj919",
+        email: "waj919@gmail.com"
       }
     },
     servers: {
         1: {
         id: 1,
         creatorId: 3,
-        name: “Gaming”
+        name: "Gaming"
       },
       2: {
         id: 2,
         creatorId: 1,
-        name: “Study”
+        name: "Study"
       },
       3: {
         id: 3,
         creatorId: 2,
-        name: “Leisure”
+        name: "Leisure"
       }
     },
     channels: {
       1: {
         id: 1,
         serverId: 1,
-        name: “league of legends”
+        name: "league of legends"
       },
       2: {
         id: 2,
