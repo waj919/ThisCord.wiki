@@ -1,4 +1,4 @@
-```js 
+```javascript 
 {
   entities: {
     users: {
@@ -116,19 +116,20 @@
         userId: 2,
         friendId: 1
       }
-    },
-    ui: {
-        loading: false,
-        modal: "sign up",
-        modal: "sign in"
-    },
-    session: {
-        currentUserId: 1,
-    },
-    errors: {
-        signin: ["Invalid email", "Invalid password"],
-        signup: ["Email is already registered", "Invalid password", "Invalid username"]
     }
+  },
+  ui: {
+      loading: false,
+      modal: "sign up",
+      modal: "sign in"
+  },
+  session: {
+      currentUserId: 1,
+  },
+  errors: {
+      signin: ["Invalid email", "Invalid password"],
+      signup: ["Email is already registered", "Invalid password", "Invalid username"]
   }
+  
 }
 ```
