@@ -36,7 +36,6 @@ ThisCord, a Discord clone, is a text and chat app that allows users to communica
 
 # 6. Direct Messaging via Private Servers (1 day)
 * Users can send messages to other users privately
-  * User can send messages to friends only
 * Will be using websocket for live chat
 * Users can edit their own private messages
 
