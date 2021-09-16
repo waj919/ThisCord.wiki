@@ -44,18 +44,15 @@
 |--------------|------------|--------------------------------|
 | `id`           | integer    | not null, primary key          |
 | `sender_id`    | integer    | not null, foreign key, indexed |
-| `chat_id`      | integer    | not null, foreign_key, indexed |
-| `server_id`      | integer    | not null, foreign_key, indexed |
 | `channel_id`      | integer    | not null, foreign_key, indexed |
 | `body`         | text       | not null                       |
 | `created_at`   | datetime   | not null                       |
 | `updated_at`   | datetime   | not null                       |
 
 * `sender_id` references `users`
-* `chat_id` references `messages`
 * `server_id`  references `servers`
 * `channel_id` references `channels`
-* `chat_id`, `sender_id`, `channel_id` and `server_id` are indexed
+* `sender_id`, `channel_id` and `server_id` are indexed
 
 # `user_servers`
 
